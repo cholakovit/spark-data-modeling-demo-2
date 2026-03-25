@@ -1,0 +1,10 @@
+[project]
+name = "spark-data-modeling-demo-2"
+version = "0.1.0"
+description = "Mid-level Spark ETL: multi-fact star schema, broadcast joins, partitioning"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pyspark>=4.1.1",
+    "pyyaml>=6.0",
+]
